@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside Davao's tech scene</title>
+<meta name="claude:search" content="A personal portfolio page for an IT student's educational tour of two Davao City tech companies: Jairosoft Inc. and PLDT Vitro. Visitors scroll through a full-width photo hero, a colorful timed itinerary and lessons learned. Animated dark blue network-mesh background with bold orange, blue and yellow color blocks and big photos, like a travel journal or startup case study.">
+<meta name="description" content="Paulo Gabriel Limit's educational tour of Jairosoft Inc. and PLDT Vitro in Davao City with Holy Cross of Davao College.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14161c;--mute:#5a5f6b;--line:#e7e8ec;--or:#ff5a1f;--bl:#1f6bff;--ye:#ffd21f;--orl:#fff1ea;--bll:#eaf1ff;--yel:#fff8d6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#050b1f;color:#eef2ff;font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:Sora,system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.05}
+p{margin:0 0 1em;max-width:64ch}
+.bgv{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;pointer-events:none;background:#050b1f url(img/network-bg.jpg) center/cover}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 40%,#050b1f22,#050b1fb0 85%)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+:focus-visible{outline:3px solid var(--bl);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<video class="bgv" autoplay muted loop playsinline preload="auto" poster="img/network-bg.jpg" aria-hidden="true"><source src="img/network-bg.mp4" type="video/mp4"></video>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:10;transition:background .25s,box-shadow .25s}
+header.solid{background:#07102bea;backdrop-filter:blur(10px);box-shadow:0 1px 0 #ffffff1f}
+header .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;height:68px}
+.mark{text-decoration:none;font:800 18px/1 Sora,sans-serif;letter-spacing:-.03em;color:#fff;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.mark i{width:30px;height:30px;border-radius:9px;background:var(--or);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
+header.solid .mark{color:#fff}
+nav{display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none;max-width:100%}
+nav a{flex:none;text-decoration:none;font-size:15px;font-weight:600;padding:10px 14px;border-radius:999px;color:#fff}
+header.solid nav a{color:#fff}
+nav a:hover{background:#ffffff26}
+header.solid nav a:hover{background:#ffffff1f}
+nav a.cta,header.solid nav a.cta{background:var(--or);color:#fff}
+@media(max-width:760px){nav a{font-size:14px;padding:8px 10px}}
+</style>
+<header id="hdr">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#about">About me</a>
+      <a href="#itinerary">Itinerary</a>
+      <a href="#learned">What I learned</a>
+      <a href="#journal">Journal</a>
+      <a href="#certificate">Certificate</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#0f2a6b}
+.hero>img{position:absolute;inset:0;object-position:50% 42%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a1a4a66 0%,#0a1a4a00 30%,#0a1a4a88 62%,#0a1a4af0 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(40px,7vw,80px);padding-top:120px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--ye);color:var(--ink);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(46px,8.4vw,116px);max-width:11ch;letter-spacing:-.05em;line-height:.95}
+.hero .lede{font-size:clamp(17px,1.7vw,21px);max-width:46ch;margin:22px 0 32px;color:#e8eeff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:flex;align-items:center;gap:12px;background:#ffffff1f;backdrop-filter:blur(8px);border:1px solid #ffffff40;border-radius:16px;padding:10px 16px 10px 10px;text-decoration:none}
+.chip b{display:grid;place-items:center;width:40px;height:40px;border-radius:11px;font:800 13px Sora,sans-serif}
+.chip span{font-weight:600;font-size:15px;line-height:1.25}
+.chip small{display:block;font-weight:500;opacity:.8;font-size:13px}
+.c1 b{background:var(--bl)}.c2 b{background:var(--ye);color:var(--ink)}.c3 b{background:var(--or)}
+</style>
+<section class="hero" id="top">
+  <img src="img/vitro-davao.jpg" alt="Vitro Davao ePLDT sign on a wood-panelled wall">
+  <div class="wrap">
+    <div class="pill">Educational tour · Holy Cross of Davao College</div>
+    <h1>Inside Davao’s tech scene</h1>
+    <p class="lede">One day, two tech companies. How software gets built and how data stays online, seen by a 3rd-year BSIT student and web developer.</p>
+    <div class="chips">
+      <a class="chip c1" href="#jairosoft"><b>9 AM</b><span>Jairosoft Inc.<small>Software development</small></span></a>
+      <a class="chip c2" href="#lunch"><b>12 PM</b><span>Lunch break<small>With the class</small></span></a>
+      <a class="chip c3" href="#pldt"><b>2 PM</b><span>PLDT Vitro<small>Innolab + data center</small></span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.marquee{background:var(--ye);overflow:hidden;white-space:nowrap;border-bottom:3px solid var(--ink)}
+.marquee div{display:inline-flex;gap:36px;padding:14px 0;font:800 clamp(18px,2.2vw,26px)/1 Sora,sans-serif;letter-spacing:-.02em;animation:slide 32s linear infinite}
+.marquee span:nth-child(3n+2){color:var(--bl)}.marquee span:nth-child(3n){color:var(--or)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-hidden="true"><div>
+  <span>Jairosoft Inc.</span><span>PLDT Innolab</span><span>Vitro Davao</span><span>Agile</span><span>Data centers</span><span>Web applications</span><span>Davao City</span>
+  <span>Jairosoft Inc.</span><span>PLDT Innolab</span><span>Vitro Davao</span><span>Agile</span><span>Data centers</span><span>Web applications</span><span>Davao City</span>
+</div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:clamp(64px,9vw,112px);padding:clamp(22px,3.5vw,44px);border-radius:32px;background:#0a1640b8;backdrop-filter:blur(6px);border:1px solid #ffffff1f}
+.me{position:relative;aspect-ratio:1;border-radius:26px;overflow:hidden;box-shadow:12px 12px 0 var(--or)}
+.about .k{display:inline-block;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--ye);color:var(--ink);margin-bottom:16px}
+.about h2{font-size:clamp(36px,5vw,62px)}
+.about .role{color:#8fb4ff;font:700 clamp(17px,1.8vw,21px) Sora,sans-serif;margin:10px 0 20px}
+.about p{color:#d5dcf2}
+.skills{margin-top:28px}
+.skills h3{font-size:22px;margin-bottom:4px}
+.skills>p{font-size:15px;color:#b8c3e6;margin-bottom:16px}
+.grp{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:10px 18px;padding:14px 0;border-top:1px solid #ffffff1f;align-items:center}
+.grp b{font-size:15px}
+.grp div{display:flex;flex-wrap:wrap;gap:8px}
+.grp span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
+.g1 span{background:var(--bl);color:#fff}.g2 span{background:var(--ye);color:var(--ink)}.g3 span{background:var(--or);color:#fff}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.me{max-width:420px;width:100%}}
+@media(max-width:520px){.grp{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section id="about" class="wrap">
+  <div class="about">
+    <figure class="me"><img src="img/paulo.jpg" alt="Portrait of Paulo Gabriel Limit"></figure>
+    <div>
+      <span class="k">About me</span>
+      <h2>Paulo Gabriel Limit</h2>
+      <div class="role">3rd Year BSIT Student</div>
+      <p>I’m Paulo, a 3rd-year BSIT student at Holy Cross of Davao College. I have basic knowledge in Game Art, Web Development and Graphical User Interface design. I’m competent in designing user-friendly applications, building responsive websites, and using coding and problem-solving strategies to produce effective software solutions.</p>
+      <div class="skills">
+        <h3>Skills</h3>
+        <p>Technologies that I’ve learned so far.</p>
+        <div class="grp g1"><b>Programming languages</b><div><span>JavaScript</span><span>C++</span><span>Java</span><span>Python</span></div></div>
+        <div class="grp g2"><b>Web development</b><div><span>HTML</span><span>CSS</span></div></div>
+        <div class="grp g3"><b>Development tools</b><div><span>Visual Studio Code</span><span>GitHub</span><span>Miro</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sh{padding:clamp(64px,9vw,112px) 0 36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.sh h2{font-size:clamp(36px,5vw,64px)}
+.sh p{color:#b8c3e6;font-size:18px;margin:0}
+@media(max-width:780px){.sh{grid-template-columns:minmax(0,1fr)}}
+.stop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(48px,7vw,88px)}
+.stop:nth-of-type(even) .ph{order:2}
+.ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 70px -25px #000c;outline:1px solid #ffffff1f}
+.ph.wide{aspect-ratio:4/3}
+.ph .t{position:absolute;top:18px;left:18px;font:800 clamp(28px,3.4vw,44px)/1 Sora,sans-serif;letter-spacing:-.04em;padding:12px 18px;border-radius:16px;color:#fff}
+.txt .k{display:inline-block;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.txt h3{font-size:clamp(30px,3.6vw,46px);margin-bottom:16px}
+.txt p{color:#d5dcf2}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tags span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:#ffffff1a;color:#fff}
+.s1 .t,.s1 .k{background:var(--bl);color:#fff}.s1 .tags span{background:var(--bll);color:var(--bl)}
+.s2 .t,.s2 .k{background:var(--ye);color:var(--ink)}
+.s3 .t,.s3 .k{background:var(--or);color:#fff}.s3 .tags span{background:var(--orl);color:#c23c0a}
+@media(max-width:820px){.stop{grid-template-columns:minmax(0,1fr)}.stop:nth-of-type(even) .ph{order:0}.ph{aspect-ratio:4/4.4}}
+</style>
+<section id="itinerary" class="wrap">
+  <div class="sh"><h2>The day, stop by stop</h2><p>From morning to afternoon: a software company, lunch with classmates and instructors, then PLDT Innolab and a data center.</p></div>
+
+  <article class="stop s1" id="jairosoft">
+    <div class="ph"><img src="img/jairosoft.jpg" alt="Students and instructors posing outside the Jairosoft building" loading="lazy"><span class="t">9:00 AM</span></div>
+    <div class="txt">
+      <span class="k">Stop 1 · Software development</span>
+      <h3>Jairosoft Inc.</h3>
+      <p>We visited Jairosoft Inc., a software company in Davao whose building also carries the Jairo Institute of Technology name. Jairosoft is made up of skilled IT professionals who build web applications, software systems and digital solutions.</p>
+      <p>During our visit, we learned how the company uses modern technologies, teamwork and Agile methods to develop and deliver high-quality software. We gathered in front of its blue glass facade for our group photo.</p>
+      <div class="tags"><span>Web applications</span><span>Software systems</span><span>Agile</span><span>Teamwork</span></div>
+    </div>
+  </article>
+
+  <article class="stop s2" id="lunch">
+    <div class="ph wide"><img src="img/lunch.jpg" alt="Classmates and an instructor taking a selfie at a long table during lunch" loading="lazy"><span class="t">12:00 PM</span></div>
+    <div class="txt">
+      <span class="k">Stop 2 · Break</span>
+      <h3>Lunch with the class</h3>
+      <p>We stopped for lunch: a chance to relax, talk about what we had seen at Jairosoft and enjoy the trip with classmates and instructors before the afternoon visit.</p>
+    </div>
+  </article>
+
+  <article class="stop s3" id="pldt">
+    <div class="ph"><img src="img/pldt.jpg" alt="Students standing in front of the PLDT and Smart building" loading="lazy"><span class="t">2:00 PM</span></div>
+    <div class="txt">
+      <span class="k">Stop 3 · Data center</span>
+      <h3>PLDT Vitro</h3>
+      <p>Our second company visit was PLDT Vitro. We sat in on a session at the PLDT Innolab and visited Vitro Davao, ePLDT’s data center. Vitro is one of the leading data center providers, offering secure, reliable and efficient data storage and management services.</p>
+      <p>The visit showed us how data centers operate, why they matter to businesses, and how they keep digital services and connectivity reliable.</p>
+      <div class="tags"><span>Data centers</span><span>Storage</span><span>Connectivity</span><span>Innovation</span></div>
+    </div>
+  </article>
+</section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.duo>div{padding:clamp(48px,7vw,88px) clamp(20px,5vw,72px);color:#fff}
+.duo .a{background:var(--bl)}.duo .b{background:var(--or)}
+.duo .k{font-weight:700;font-size:14px;background:#ffffff2e;padding:6px 12px;border-radius:999px;display:inline-block}
+.duo h3{font-size:clamp(32px,4vw,52px);margin:18px 0 14px}
+.duo p{opacity:.95;max-width:44ch}
+.duo dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;margin:24px 0 0;font-size:15px}
+.duo dt{opacity:.75}.duo dd{margin:0;font-weight:600}
+@media(max-width:780px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="duo" id="companies" aria-label="The two companies">
+  <div class="a">
+    <span class="k">Building software</span>
+    <h3>Jairosoft Inc.</h3>
+    <p>A Davao software developer creating web applications, software systems and digital solutions with a team of IT professionals.</p>
+    <dl><dt>Focus</dt><dd>Software development</dd><dt>Method</dt><dd>Agile, team-based delivery</dd><dt>Visit</dt><dd>9:00 AM</dd></dl>
+  </div>
+  <div class="b">
+    <span class="k">Keeping it running</span>
+    <h3>PLDT Vitro</h3>
+    <p>ePLDT’s data center business. We joined a session at PLDT Innolab and toured Vitro Davao.</p>
+    <dl><dt>Focus</dt><dd>Data storage and management</dd><dt>Sites</dt><dd>PLDT Innolab, Vitro Davao</dd><dt>Visit</dt><dd>2:00 PM</dd></dl>
+  </div>
+</section>
+
+<style>
+.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:clamp(64px,9vw,112px)}
+.learn div{border-radius:24px;padding:30px}
+.learn b{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;font:800 18px Sora,sans-serif;margin-bottom:22px}
+.learn h3{color:var(--ink);font-size:23px;letter-spacing:-.03em;margin-bottom:10px}
+.learn p{color:#3a3f4b;font-size:16px;margin:0}
+.l1{background:var(--bll)}.l1 b{background:var(--bl);color:#fff}
+.l2{background:var(--yel)}.l2 b{background:var(--ye)}
+.l3{background:var(--orl)}.l3 b{background:var(--or);color:#fff}
+@media(max-width:880px){.learn{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="learned" class="wrap">
+  <div class="sh"><h2>What I learned</h2><p>Three things I’m taking back to class and into my own projects.</p></div>
+  <div class="learn">
+    <div class="l1"><b>1</b><h3>Agile is a team habit</h3><p>At Jairosoft, good software came from modern tools plus a team that plans, builds and reviews together in short cycles.</p></div>
+    <div class="l2"><b>2</b><h3>Every app needs a home</h3><p>At Vitro Davao, I saw where data actually lives, and how secure, reliable storage keeps business services online.</p></div>
+    <div class="l3"><b>3</b><h3>Davao has a real tech scene</h3><p>Both visits showed that software and infrastructure careers are growing right here in the city.</p></div>
+  </div>
+</section>
+
+<style>
+.jr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:clamp(64px,9vw,112px)}
+.jc{border-radius:28px;overflow:hidden;background:#0a1640c4;backdrop-filter:blur(6px);border:1px solid #ffffff1f;display:flex;flex-direction:column}
+.jh{padding:26px 28px 22px;color:#fff}
+.j1 .jh{background:var(--bl)}.j2 .jh{background:var(--or)}
+.jh .n{font-size:14px;font-weight:700;opacity:.85}
+.jh h3{font-size:clamp(28px,3vw,38px);margin:6px 0 10px}
+.jh .tl{font:700 16px/1.4 Sora,sans-serif;margin:0;opacity:.95}
+.jb{padding:24px 28px 30px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:22px;align-items:start}
+.pg{display:block;border-radius:14px;overflow:hidden;aspect-ratio:3/4;transform:rotate(-2deg);box-shadow:0 14px 30px -12px #000c;outline:4px solid #fff}
+.pg+small{display:block;font-size:13px;color:#b8c3e6;margin-top:12px;text-align:center}
+.jb h4{margin:0 0 8px;font:700 15px Sora,sans-serif;color:var(--ye)}
+.jb h4:not(:first-child){margin-top:20px}
+.jb p,.jb li{color:#d5dcf2;font-size:15.5px}
+.jb ul{margin:0;padding-left:18px}
+.jb li{margin-bottom:5px}
+.jb li::marker{color:var(--ye)}
+.stack{display:flex;flex-wrap:wrap;gap:8px}
+.stack span{font-size:14px;font-weight:600;padding:5px 11px;border-radius:999px;background:#ffffff1a;color:#fff}
+@media(max-width:980px){.jr{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.jb{grid-template-columns:minmax(0,1fr)}.pg{max-width:200px}}
+</style>
+<section id="journal" class="wrap">
+  <div class="sh"><h2>Reflection journals in tour</h2><p>My handwritten notes from each company visit on November 25, 2026, typed up below.</p></div>
+  <div class="jr">
+    <article class="jc j1">
+      <div class="jh">
+        <div class="n">First · Jairosoft Inc.</div>
+        <h3>Jairosoft Inc.</h3>
+        <p class="tl">Certified Architects, Project Managers, Full-Stack and Software Test Developers</p>
+      </div>
+      <div class="jb">
+        <div><a class="pg" href="img/notes-jairosoft.jpg"><img src="img/notes-jairosoft.jpg" alt="Handwritten notes page for Jairosoft Inc." loading="lazy"></a><small>My notes page</small></div>
+        <div>
+          <h4>Learnings &amp; observations</h4>
+          <ul>
+            <li>We were introduced to Jairosoft, a small company and community for IT developers.</li>
+            <li><b>Bubble</b> – a no-code app development platform. Its benefits: no code, scalable and cost-effective.</li>
+            <li>I learned how a software development company operates and how professionals work together to create software solutions.</li>
+          </ul>
+          <h4>Technologies we were introduced to</h4>
+          <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ASP.NET Core</span><span>C#</span><span>SQL</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="jc j2">
+      <div class="jh">
+        <div class="n">Second · PLDT Vitro</div>
+        <h3>PLDT Vitro</h3>
+        <p class="tl">Enterprises, Hyperscalers and Telcos, Empowering Digital Transformation</p>
+      </div>
+      <div class="jb">
+        <div><a class="pg" href="img/notes-pldt.jpg"><img src="img/notes-pldt.jpg" alt="Handwritten notes page for PLDT Vitro" loading="lazy"></a><small>My notes page</small></div>
+        <div>
+          <h4>Topics</h4>
+          <ul>
+            <li><b>NFV</b> – Network Function Virtualization</li>
+            <li>The evolution of network architecture</li>
+          </ul>
+          <h4>Inside the data center</h4>
+          <ul>
+            <li>Redundancy everywhere: each rack has redundancy measures, and so does the data center as a whole</li>
+            <li>Fire suppression system</li>
+            <li>Labelled cold aisle, with sensors that keep the temperature in check</li>
+            <li>The UPS room, where they showed us the flow of electricity</li>
+            <li>Power from Davao Light’s lines gets cleaned through a rectifier</li>
+            <li>Color-coded power lines, labelled server racks and grey fiber trays</li>
+            <li>Cisco equipment used for primary transport, over multimode fiber optics</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.cert{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(20px,3vw,36px);border-radius:32px;background:#0a1640c4;backdrop-filter:blur(6px);border:1px solid #ffffff1f;margin-bottom:clamp(64px,9vw,112px)}
+.cimg{display:block;border-radius:18px;overflow:hidden;aspect-ratio:2048/1577;box-shadow:0 24px 50px -20px #000d;outline:6px solid var(--ye);transition:transform .3s}
+.cimg:hover{transform:scale(1.015)}
+.cert .k{display:inline-block;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--ye);color:var(--ink);margin-bottom:16px}
+.cert h3{font-size:clamp(28px,3.4vw,44px);margin-bottom:8px}
+.cert .who{font:700 18px Sora,sans-serif;color:#8fb4ff;margin-bottom:20px}
+.cert dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:0 0 20px;border-top:1px solid #ffffff1f}
+.cert dt,.cert dd{padding:12px 0;border-bottom:1px solid #ffffff1f;margin:0;font-size:15.5px}
+.cert dt{color:#b8c3e6;padding-right:20px}
+.cert dd{font-weight:600}
+.cert p{color:#d5dcf2}
+.cos2{display:flex;flex-wrap:wrap;gap:8px}
+.cos2 span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;color:#fff}
+.cos2 span:first-child{background:var(--bl)}.cos2 span:last-child{background:var(--or)}
+@media(max-width:900px){.cert{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="certificate" class="wrap">
+  <div class="sh"><h2>Certificates and achievements</h2><p>Davao Educational Trip</p></div>
+  <div class="cert">
+    <a class="cimg" href="img/certificate.jpg"><img src="img/certificate.jpg" alt="Certificate of Completion from World of Adventures Travel and Tours awarded to Paulo Gabriel O. Limit for the Educational Tour in Davao on November 25, 2026" loading="lazy"></a>
+    <div>
+      <span class="k">Certificate of Completion</span>
+      <h3>Educational Tour in Davao</h3>
+      <div class="who">Paulo Gabriel O. Limit</div>
+      <dl>
+        <dt>Issued</dt><dd>November 25, 2026</dd>
+        <dt>Organized by</dt><dd>World of Adventures Travel and Tours</dd>
+        <dt>Location</dt><dd>Davao City, Philippines</dd>
+      </dl>
+      <p>Awarded for active participation and successful completion of company visits to leading IT firms in Davao.</p>
+      <div class="cos2"><span>PLDT Vitro Inc.</span><span>Jairosoft Inc.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#050b1ff0;border-top:8px solid var(--or);padding:clamp(64px,9vw,104px) 0 28px}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:end}
+.ct .k{display:inline-block;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--ye);color:var(--ink);margin-bottom:16px}
+.ct h2{font-size:clamp(38px,5.6vw,72px)}
+.ct h2 span{display:block;color:#8fb4ff;font-size:.36em;letter-spacing:-.02em;margin-top:14px;font-weight:700}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;border-radius:18px;background:#ffffff12;border:1px solid #ffffff1a;text-decoration:none;transition:background .2s}
+.cl a:hover{background:#ffffff24}
+.cl i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:#fff}
+.cl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cl small{display:block;font-size:13px;color:#b8c3e6}
+.cl b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.i1{background:var(--bl)}.i2{background:var(--or)}.i3{background:#e8a800}.i4{background:#24292f}
+.base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:64px;font-size:14px;color:#8a95bd}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact">
+  <div class="wrap">
+    <div class="ct">
+      <div>
+        <span class="k">Contact</span>
+        <h2>Let’s connect<span>Paulo Gabriel Limit · 3rd Year BSIT Student</span></h2>
+      </div>
+      <div class="cl">
+        <div><i class="i1"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Location</small><b>Davao City, Philippines</b></span></div>
+        <a href="mailto:paulogabriellimit@gmail.com"><i class="i2"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span><small>Personal email</small><b>paulogabriellimit@gmail.com</b></span></a>
+        <a href="mailto:paulogabriel.limit@hcdc.edu.ph"><i class="i3"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg></i><span><small>School email</small><b>paulogabriel.limit@hcdc.edu.ph</b></span></a>
+        <a href="https://github.com/paulogabriellimit-hue"><i class="i4"><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></i><span><small>GitHub</small><b>github.com/paulogabriellimit-hue</b></span></a>
+      </div>
+    </div>
+    <div class="base"><span>Davao City, Philippines</span><span>Educational tour · Holy Cross of Davao College</span></div>
+  </div>
+</footer>
+
+
+
+
+<script>
+{
+  const h=document.getElementById('hdr');
+  const v=document.querySelector('.bgv');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches&&v){v.removeAttribute('autoplay');v.pause();}
+  const set=()=>h.classList.toggle('solid',scrollY>window.innerHeight*0.6);
+  addEventListener('scroll',set,{passive:true});set();
+}
+</script>
+</body>
+</html>
